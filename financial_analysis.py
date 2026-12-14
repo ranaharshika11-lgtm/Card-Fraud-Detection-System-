@@ -8,9 +8,9 @@ st.set_page_config(
     layout="wide",
 )
 
-df = pd.read_csv("cards_data.csv")  # rename your file or change this path
+df = pd.read_csv("cards_data (1).csv")  
 
-# Accept alternate column names used in some versions of the dataset
+
 df = df.rename(columns={
     "acct_open_date": "acct_open_dt",
     "card_on_dark_web": "cards_on_dark_web",
